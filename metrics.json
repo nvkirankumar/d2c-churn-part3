@@ -1,0 +1,57 @@
+{
+  "baseline_lr": {
+    "val": {
+      "accuracy": 0.8125,
+      "precision": 0.7917,
+      "recall": 0.7755,
+      "f1": 0.7835,
+      "roc_auc": 0.8836,
+      "pr_auc": 0.8637
+    },
+    "test": {
+      "accuracy": 0.8214,
+      "precision": 0.814,
+      "recall": 0.8333,
+      "f1": 0.8235,
+      "roc_auc": 0.8905,
+      "pr_auc": 0.8817
+    }
+  },
+  "lgbm_default_threshold": {
+    "val": {
+      "accuracy": 0.8095,
+      "precision": 0.7785,
+      "recall": 0.7891,
+      "f1": 0.7838,
+      "roc_auc": 0.8702,
+      "pr_auc": 0.8503
+    },
+    "test": {
+      "accuracy": 0.7946,
+      "precision": 0.7861,
+      "recall": 0.8095,
+      "f1": 0.7977,
+      "roc_auc": 0.8658,
+      "pr_auc": 0.8378
+    }
+  },
+  "lgbm_chosen_threshold": {
+    "threshold": 0.4,
+    "val": {
+      "accuracy": 0.7857,
+      "precision": 0.7246,
+      "recall": 0.8231,
+      "f1": 0.7707,
+      "roc_auc": 0.8702,
+      "pr_auc": 0.8503
+    },
+    "test": {
+      "accuracy": 0.8036,
+      "precision": 0.7656,
+      "recall": 0.875,
+      "f1": 0.8167,
+      "roc_auc": 0.8658,
+      "pr_auc": 0.8378
+    }
+  }
+}
